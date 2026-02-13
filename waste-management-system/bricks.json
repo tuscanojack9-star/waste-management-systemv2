@@ -1,0 +1,16 @@
+[
+    {
+        "date": "2026-02-10 05:32:05",
+        "plastic_used": "123",
+        "bricks": "1",
+        "barangay": "Main",
+        "collector": "collector1"
+    },
+    {
+        "date": "2026-02-10 05:34:51",
+        "plastic_used": "1",
+        "bricks": "1",
+        "barangay": "Main",
+        "collector": "collector1"
+    }
+]

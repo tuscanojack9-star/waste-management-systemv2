@@ -1,0 +1,32 @@
+[
+    {
+        "email": "collector@email.com",
+        "username": "collector1",
+        "password": "1234",
+        "role": "collector"
+    },
+    {
+        "username": "admin",
+        "password": "TEMPI61PBKQW",
+        "role": "user",
+        "email": "tuscanojack9@gmail.com"
+    },
+    {
+        "username": "jack",
+        "password": "123456",
+        "role": "user",
+        "email": "jrtuscano@lbfinc.org"
+    },
+    {
+        "username": "test",
+        "password": "test123",
+        "role": "user",
+        "email": "test@user.com"
+    },
+     {
+        "username": "admin",
+        "password": "admin123",
+        "role": "admin",
+        "email": "admin@waste.com"
+    }
+]

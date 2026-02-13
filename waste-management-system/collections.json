@@ -1,0 +1,17 @@
+[
+    {
+        "collector": "collector1",
+        "location": "tabaco",
+        "waste_type": "recyclable",
+        "weight": "123",
+        "date": "2026-02-10 04:10:08"
+    },
+    {
+        "date": "2026-02-10 05:11:43",
+        "collector": "collector1",
+        "location": "MALINAO",
+        "type": "Plastic",
+        "weight": "N\/A",
+        "truck": "N\/A"
+    }
+]
